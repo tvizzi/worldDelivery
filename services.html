@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Услуги | World Delivery</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <script src="header.js"></script>
+  <script>loadHeader('services');</script>
+
+  <section class="page-hero bg-black">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="index.html">Главная</a><span>/</span>Услуги</nav>
+      <h1>Наши <em>услуги</em></h1>
+      <p class="lead">Полный спектр услуг в сфере ж/д логистики — от разработки схемы крепления до доставки на конечный объект</p>
+    </div>
+  </section>
+
+  <section class="page-section bg-dark">
+    <div class="container">
+      <div class="section-label">Основные направления</div>
+      <div class="services-page-grid" style="margin-bottom:1px;">
+        <a href="lashing.html" class="service-tile"><div class="service-tile-num">01</div><h3>Ж/Д Крепление и Увязка</h3><p>Разработка схем, НТУ/МТУ, профессиональная погрузка опытными бригадами</p><span class="arrow-link">Подробнее →</span></a>
+        <a href="rolling-stock.html" class="service-tile"><div class="service-tile-num">02</div><h3>Предоставление Подвижного Состава</h3><p>Полувагоны, универсальные платформы, крытые вагоны и цистерны в аренду</p><span class="arrow-link">Подробнее →</span></a>
+        <a href="containers.html" class="service-tile"><div class="service-tile-num">03</div><h3>Контейнерные Перевозки</h3><p>Погрузка, отправка и доставка контейнеров 20ft / 40ft по всей России</p><span class="arrow-link">Подробнее →</span></a>
+        <a href="sea-services.html" class="service-tile"><div class="service-tile-num">04</div><h3>Морские Перевозки</h3><p>Арктическая логистика по Северному морскому пути через основные порты</p><span class="arrow-link">Подробнее →</span></a>
+        <a href="rental-services.html" class="service-tile"><div class="service-tile-num">05</div><h3>Аренда Спецтехники</h3><p>Автокраны 25 т, полуприцепы, тралы до 35 т. Работа на месторождениях Ямала</p><span class="arrow-link">Подробнее →</span></a>
+        <a href="oilfields.html" class="service-tile"><div class="service-tile-num">06</div><h3>Доставка на месторождения</h3><p>Комплексная логистика: закупка МТР и доставка на объекты Полуострова Ямал</p><span class="arrow-link">Подробнее →</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-section bg-black">
+    <div class="container">
+      <div class="section-label">Дополнительные услуги</div>
+      <div class="services-page-grid">
+        <a href="customs.html" class="service-tile"><div class="service-tile-num">07</div><h3>Таможенное оформление</h3><span class="arrow-link">Подробнее →</span></a>
+        <a href="storage.html" class="service-tile"><div class="service-tile-num">08</div><h3>Хранение грузов</h3><span class="arrow-link">Подробнее →</span></a>
+        <a href="insurance.html" class="service-tile"><div class="service-tile-num">09</div><h3>Страхование груза</h3><span class="arrow-link">Подробнее →</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section"><div class="container cta-inner"><div class="cta-text"><h2>Не нашли нужную услугу?</h2><p>Свяжитесь с нами — подберём решение под вашу задачу</p></div><button class="btn-white" onclick="openModal()">Получить консультацию</button></div></section>
+
+  <div class="modal-overlay" id="requestModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <h3>Оставить заявку</h3>
+      <p class="sub">Специалист свяжется с вами в течение часа</p>
+      <form id="requestForm" onsubmit="submitForm(event)">
+        <input type="text" placeholder="Ваше имя или компания" required>
+        <input type="tel" placeholder="+7 (___) ___-__-__" required>
+        <select>
+          <option value="" disabled selected>Выберите услугу...</option>
+          <option>Ж/Д крепление и увязка</option>
+          <option>Подвижной состав (аренда)</option>
+          <option>Контейнерные перевозки</option>
+          <option>Морские перевозки</option>
+          <option>Аренда спецтехники</option>
+          <option>Другое</option>
+        </select>
+        <input type="text" placeholder="Откуда → Куда">
+        <textarea placeholder="Описание груза (тип, вес, объём)" rows="3"></textarea>
+        <button type="submit" class="btn-request" style="width:100%;height:50px;font-size:14px;">Отправить заявку</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="images/logo.svg" alt="World Delivery">
+          <p>Транспортно-экспедиционная компания. Ж/Д перевозки по всей России с 2016 года.</p>
+        </div>
+        <div class="footer-col">
+          <h6>Услуги</h6>
+          <a href="lashing.html">Ж/Д Крепление и Увязка</a>
+          <a href="rolling-stock.html">Подвижной состав</a>
+          <a href="containers.html">Контейнерные перевозки</a>
+          <a href="sea-services.html">Морские перевозки</a>
+          <a href="rental-services.html">Аренда спецтехники</a>
+          <a href="oilfields.html">Доставка на месторождения</a>
+        </div>
+        <div class="footer-col">
+          <h6>Компания</h6>
+          <a href="about.html">О компании</a>
+          <a href="services.html">Все услуги</a>
+          <a href="documents.html">Документы</a>
+          <a href="partnership.html">Сотрудничество</a>
+          <a href="contacts.html">Контакты</a>
+        </div>
+        <div class="footer-col">
+          <h6>Контакты</h6>
+          <div class="footer-contact">
+            <a href="tel:+79219826098" class="ph">+7 (921) 982-60-98</a>
+            <p>Специалист по логистике</p>
+          </div>
+          <div class="footer-contact">
+            <a href="tel:+79129477429" class="ph">+7 (912) 947-74-29</a>
+            <p>Руководитель отдела</p>
+          </div>
+          <div class="footer-contact">
+            <a href="mailto:manager@world-d.ru" class="em">manager@world-d.ru</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 ООО «ВОЛД ДЕЛИВ». Все права защищены.</p>
+        <p>ИНН: ? — ОГРН: ?</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Подвижной Состав | World Delivery</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <script src="header.js"></script>
+  <script>loadHeader('services');</script>
+
+  <section class="page-hero bg-black">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="index.html">Главная</a><span>/</span><a href="services.html">Услуги</a><span>/</span>Подвижной состав</nav>
+      <h1>Предоставление<br><em>Подвижного Состава</em></h1>
+      <p class="lead">Полувагоны, платформы, крытые вагоны и цистерны в аренду. Весь парк обслужен и готов к подаче.</p>
+    </div>
+  </section>
+
+  <section class="page-section bg-dark">
+    <div class="container two-col">
+      <div>
+        <div class="section-label">Об услуге</div>
+        <h2 class="section-title">Аренда вагонов <em>по всей РФ</em></h2>
+        <p class="section-sub">Весь спектр подвижного состава для любых типов грузов. Разовые рейсы или долгосрочная аренда на специальных условиях.</p>
+        <div class="feature-list">
+          <div class="feature-item"><span class="feature-num">—</span><div class="feature-body"><h4>Любой срок</h4><p>От 1 рейса до длительной аренды с гибкой оплатой</p></div></div>
+          <div class="feature-item"><span class="feature-num">—</span><div class="feature-body"><h4>Гарантия подачи</h4><p>Вагон подаётся к месту погрузки в согласованный срок</p></div></div>
+          <div class="feature-item"><span class="feature-num">—</span><div class="feature-body"><h4>GPS мониторинг</h4><p>Отслеживание местоположения в режиме реального времени</p></div></div>
+          <div class="feature-item"><span class="feature-num">—</span><div class="feature-body"><h4>Полная отчётность</h4><p>Прозрачная отчётность по каждому рейсу</p></div></div>
+        </div>
+      </div>
+      <div class="form-card" style="position:sticky;top:90px;">
+        <h3>Заказать вагоны</h3>
+        <p>Укажите тип и количество — рассчитаем стоимость</p>
+        <form onsubmit="submitForm(event)">
+          <input type="text" placeholder="Компания / имя" required>
+          <input type="tel" placeholder="+7 (___) ___-__-__" required>
+          <select><option value="" disabled selected>Тип вагона...</option><option>Полувагон</option><option>Универсальная платформа</option><option>Крытый вагон</option><option>Фитинговая платформа</option><option>Цистерна</option></select>
+          <input type="text" placeholder="Откуда → Куда">
+          <textarea placeholder="Описание груза" rows="2"></textarea>
+          <button type="submit" class="btn-request" style="width:100%;height:50px;font-size:14px;">Получить расчёт</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-section bg-black">
+    <div class="container">
+      <div class="section-label">Типы вагонов</div>
+      <h2 class="section-title">Виды <em>подвижного состава</em></h2>
+      <p class="section-sub">Подбираем оптимальный тип под характеристики вашего груза</p>
+      <div>
+        <div class="cargo-row"><div class="cargo-num">01</div><div class="cargo-body"><h3>Полувагоны</h3><p>Универсальные вагоны без крыши для сыпучих и кусковых грузов. Наиболее распространённый тип. Удобная боковая и верхняя загрузка через люки.</p><dl class="cargo-meta"><div><dt>Грузоподъёмность</dt><dd>69–75 т</dd></div><div><dt>Объём</dt><dd>76–94 м³</dd></div><div><dt>Что перевозят</dt><dd>Уголь, щебень, руда</dd></div></dl></div></div>
+        <div class="cargo-row"><div class="cargo-num">02</div><div class="cargo-body"><h3>Универсальные платформы</h3><p>Открытые платформы с откидными бортами. Строительная техника, металлоконструкции, трубы. Возможна боковая и верхняя загрузка.</p><dl class="cargo-meta"><div><dt>Грузоподъёмность</dt><dd>70–72 т</dd></div><div><dt>Длина</dt><dd>13.4–19.6 м</dd></div><div><dt>Что перевозят</dt><dd>Техника, трубы, конструкции</dd></div></dl></div></div>
+        <div class="cargo-row"><div class="cargo-num">03</div><div class="cargo-body"><h3>Крытые вагоны</h3><p>Закрытые вагоны для защиты груза от атмосферных воздействий. Боковые раздвижные двери для удобной погрузки.</p><dl class="cargo-meta"><div><dt>Грузоподъёмность</dt><dd>68 т</dd></div><div><dt>Объём</dt><dd>120–138 м³</dd></div><div><dt>Что перевозят</dt><dd>Тарные грузы, бумага</dd></div></dl></div></div>
+        <div class="cargo-row"><div class="cargo-num">04</div><div class="cargo-body"><h3>Фитинговые платформы</h3><p>Специальные платформы с фитинговыми упорами для контейнеров. Жёсткая фиксация за угловые фитинги по стандарту ISO.</p><dl class="cargo-meta"><div><dt>Грузоподъёмность</dt><dd>70 т</dd></div><div><dt>Загрузка</dt><dd>1×40ft или 2×20ft</dd></div><div><dt>Фиксация</dt><dd>Замки ISO</dd></div></dl></div></div>
+        <div class="cargo-row"><div class="cargo-num">05</div><div class="cargo-body"><h3>Цистерны</h3><p>Специализированные ёмкости для жидких грузов: нефтепродукты, химические вещества. Варианты с подогревом и без.</p><dl class="cargo-meta"><div><dt>Объём</dt><dd>60–85 м³</dd></div><div><dt>Что перевозят</dt><dd>Нефтепродукты, химия</dd></div><div><dt>Опции</dt><dd>С подогревом / без</dd></div></dl></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section"><div class="container cta-inner"><div class="cta-text"><h2>Нужны вагоны?</h2><p>Стоимость рассчитаем в течение часа</p></div><button class="btn-white" onclick="openModal()">Заказать вагоны</button></div></section>
+
+  <div class="modal-overlay" id="requestModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <h3>Оставить заявку</h3>
+      <p class="sub">Специалист свяжется с вами в течение часа</p>
+      <form id="requestForm" onsubmit="submitForm(event)">
+        <input type="text" placeholder="Ваше имя или компания" required>
+        <input type="tel" placeholder="+7 (___) ___-__-__" required>
+        <select>
+          <option value="" disabled selected>Выберите услугу...</option>
+          <option>Ж/Д крепление и увязка</option>
+          <option>Подвижной состав (аренда)</option>
+          <option>Контейнерные перевозки</option>
+          <option>Морские перевозки</option>
+          <option>Аренда спецтехники</option>
+          <option>Другое</option>
+        </select>
+        <input type="text" placeholder="Откуда → Куда">
+        <textarea placeholder="Описание груза (тип, вес, объём)" rows="3"></textarea>
+        <button type="submit" class="btn-request" style="width:100%;height:50px;font-size:14px;">Отправить заявку</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="images/logo.svg" alt="World Delivery">
+          <p>Транспортно-экспедиционная компания. Ж/Д перевозки по всей России с 2016 года.</p>
+        </div>
+        <div class="footer-col">
+          <h6>Услуги</h6>
+          <a href="lashing.html">Ж/Д Крепление и Увязка</a>
+          <a href="rolling-stock.html">Подвижной состав</a>
+          <a href="containers.html">Контейнерные перевозки</a>
+          <a href="sea-services.html">Морские перевозки</a>
+          <a href="rental-services.html">Аренда спецтехники</a>
+          <a href="oilfields.html">Доставка на месторождения</a>
+        </div>
+        <div class="footer-col">
+          <h6>Компания</h6>
+          <a href="about.html">О компании</a>
+          <a href="services.html">Все услуги</a>
+          <a href="documents.html">Документы</a>
+          <a href="partnership.html">Сотрудничество</a>
+          <a href="contacts.html">Контакты</a>
+        </div>
+        <div class="footer-col">
+          <h6>Контакты</h6>
+          <div class="footer-contact">
+            <a href="tel:+79219826098" class="ph">+7 (921) 982-60-98</a>
+            <p>Специалист по логистике</p>
+          </div>
+          <div class="footer-contact">
+            <a href="tel:+79129477429" class="ph">+7 (912) 947-74-29</a>
+            <p>Руководитель отдела</p>
+          </div>
+          <div class="footer-contact">
+            <a href="mailto:manager@world-d.ru" class="em">manager@world-d.ru</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 ООО «ВОЛД ДЕЛИВ». Все права защищены.</p>
+        <p>ИНН: ? — ОГРН: ?</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

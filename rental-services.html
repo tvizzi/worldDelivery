@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Аренда Спецтехники | World Delivery</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <script src="header.js"></script>
+  <script>loadHeader('services');</script>
+
+  <section class="page-hero bg-black">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="index.html">Главная</a><span>/</span><a href="services.html">Услуги</a><span>/</span>Аренда спецтехники</nav>
+      <h1>Аренда <em>Спецтехники</em></h1>
+      <p class="lead">Собственный парк: автокраны 25 т, полуприцепы 20 т, тралы до 35 т. Базирование на Бованенковском месторождении.</p>
+    </div>
+  </section>
+
+  <section class="page-section bg-dark">
+    <div class="container two-col">
+      <div>
+        <div class="section-label">Парк техники</div>
+        <h2 class="section-title">Что сдаём <em>в аренду</em></h2>
+        <p class="section-sub">Полностью укомплектованная и обслуженная техника для работы в сложных климатических условиях Крайнего Севера.</p>
+        <div class="specs-grid" style="margin-bottom:36px;">
+          <div class="spec-item"><dt>Автокраны</dt><dd>25 т</dd></div>
+          <div class="spec-item"><dt>Полуприцепы</dt><dd>20 т</dd></div>
+          <div class="spec-item"><dt>Тралы</dt><dd>35 т</dd></div>
+          <div class="spec-item"><dt>Водители</dt><dd>3+ лет стажа</dd></div>
+          <div class="spec-item"><dt>Мониторинг</dt><dd>GPS/ГЛОНАСС</dd></div>
+          <div class="spec-item"><dt>Базирование</dt><dd>п. Ямал</dd></div>
+        </div>
+        <div class="feature-list">
+          <div class="feature-item"><span class="feature-num">—</span><div class="feature-body"><h4>Опытный персонал</h4><p>Водители со стажем 3+ лет, ежегодный медосмотр, знание специфики месторождений</p></div></div>
+          <div class="feature-item"><span class="feature-num">—</span><div class="feature-body"><h4>Полное оснащение</h4><p>GPS мониторинг, видеорегистраторы, датчики безопасности</p></div></div>
+          <div class="feature-item"><span class="feature-num">—</span><div class="feature-body"><h4>Документация</h4><p>Полный пакет регистрационных документов, свидетельство ОПО на автокраны</p></div></div>
+          <div class="feature-item"><span class="feature-num">—</span><div class="feature-body"><h4>Работы на всех объектах Ямала</h4><p>Бованенковское месторождение и все объекты полуострова ЯМАЛ</p></div></div>
+        </div>
+      </div>
+      <div class="form-card" style="position:sticky;top:90px;">
+        <h3>Заказать расчёт</h3>
+        <p>Укажите тип техники и период</p>
+        <form onsubmit="submitForm(event)">
+          <input type="text" placeholder="Компания / имя" required>
+          <input type="tel" placeholder="+7 (___) ___-__-__" required>
+          <select><option value="" disabled selected>Тип техники...</option><option>Автокран 25 т</option><option>Полуприцеп бортовой 20 т</option><option>Трал до 35 т</option></select>
+          <input type="text" placeholder="Период аренды">
+          <textarea placeholder="Детали" rows="2"></textarea>
+          <button type="submit" class="btn-request" style="width:100%;height:50px;font-size:14px;">Узнать стоимость</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section"><div class="container cta-inner"><div class="cta-text"><h2>Нужна техника на месторождении?</h2><p>Рассчитаем условия аренды в течение часа</p></div><button class="btn-white" onclick="openModal()">Оставить заявку</button></div></section>
+
+  <div class="modal-overlay" id="requestModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <h3>Оставить заявку</h3>
+      <p class="sub">Специалист свяжется с вами в течение часа</p>
+      <form id="requestForm" onsubmit="submitForm(event)">
+        <input type="text" placeholder="Ваше имя или компания" required>
+        <input type="tel" placeholder="+7 (___) ___-__-__" required>
+        <select>
+          <option value="" disabled selected>Выберите услугу...</option>
+          <option>Ж/Д крепление и увязка</option>
+          <option>Подвижной состав (аренда)</option>
+          <option>Контейнерные перевозки</option>
+          <option>Морские перевозки</option>
+          <option>Аренда спецтехники</option>
+          <option>Другое</option>
+        </select>
+        <input type="text" placeholder="Откуда → Куда">
+        <textarea placeholder="Описание груза (тип, вес, объём)" rows="3"></textarea>
+        <button type="submit" class="btn-request" style="width:100%;height:50px;font-size:14px;">Отправить заявку</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="images/logo.svg" alt="World Delivery">
+          <p>Транспортно-экспедиционная компания. Ж/Д перевозки по всей России с 2016 года.</p>
+        </div>
+        <div class="footer-col">
+          <h6>Услуги</h6>
+          <a href="lashing.html">Ж/Д Крепление и Увязка</a>
+          <a href="rolling-stock.html">Подвижной состав</a>
+          <a href="containers.html">Контейнерные перевозки</a>
+          <a href="sea-services.html">Морские перевозки</a>
+          <a href="rental-services.html">Аренда спецтехники</a>
+          <a href="oilfields.html">Доставка на месторождения</a>
+        </div>
+        <div class="footer-col">
+          <h6>Компания</h6>
+          <a href="about.html">О компании</a>
+          <a href="services.html">Все услуги</a>
+          <a href="documents.html">Документы</a>
+          <a href="partnership.html">Сотрудничество</a>
+          <a href="contacts.html">Контакты</a>
+        </div>
+        <div class="footer-col">
+          <h6>Контакты</h6>
+          <div class="footer-contact">
+            <a href="tel:+79219826098" class="ph">+7 (921) 982-60-98</a>
+            <p>Специалист по логистике</p>
+          </div>
+          <div class="footer-contact">
+            <a href="tel:+79129477429" class="ph">+7 (912) 947-74-29</a>
+            <p>Руководитель отдела</p>
+          </div>
+          <div class="footer-contact">
+            <a href="mailto:manager@world-d.ru" class="em">manager@world-d.ru</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 ООО «ВОЛД ДЕЛИВ». Все права защищены.</p>
+        <p>ИНН: ? — ОГРН: ?</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

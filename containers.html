@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контейнерные Перевозки | World Delivery</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <script src="header.js"></script>
+  <script>loadHeader('services');</script>
+
+  <section class="page-hero bg-black">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="index.html">Главная</a><span>/</span><a href="services.html">Услуги</a><span>/</span>Контейнерные перевозки</nav>
+      <h1>Контейнерные <em>Перевозки</em></h1>
+      <p class="lead">Погрузка, отправка и доставка контейнеров всех типов по всей России и на месторождения Ямала.</p>
+    </div>
+  </section>
+
+  <section class="page-section bg-dark">
+    <div class="container two-col">
+      <div>
+        <div class="section-label">Об услуге</div>
+        <h2 class="section-title">Полный цикл <em>от погрузки до доставки</em></h2>
+        <p class="section-sub">Работаем со всеми типами контейнеров. Подберём оптимальный под характеристики вашего груза.</p>
+        <div class="feature-list">
+          <div class="feature-item"><span class="feature-num">01</span><div class="feature-body"><h4>Подбор типа контейнера</h4><p>Анализируем характеристики груза и рекомендуем оптимальный вариант</p></div></div>
+          <div class="feature-item"><span class="feature-num">02</span><div class="feature-body"><h4>Погрузка и крепление внутри</h4><p>Профессиональная укладка груза в контейнере</p></div></div>
+          <div class="feature-item"><span class="feature-num">03</span><div class="feature-body"><h4>Пломбировка и документы</h4><p>Полное оформление для отправки по ж/д</p></div></div>
+          <div class="feature-item"><span class="feature-num">04</span><div class="feature-body"><h4>Отправка и GPS мониторинг</h4><p>Контроль движения контейнера до получателя</p></div></div>
+        </div>
+      </div>
+      <div class="form-card" style="position:sticky;top:90px;">
+        <h3>Рассчитать фрахт</h3>
+        <p>Укажите тип контейнера и маршрут</p>
+        <form onsubmit="submitForm(event)">
+          <input type="text" placeholder="Компания / имя" required>
+          <input type="tel" placeholder="+7 (___) ___-__-__" required>
+          <select><option value="" disabled selected>Тип контейнера...</option><option>20ft стандарт</option><option>40ft стандарт</option><option>40ft High Cube</option><option>Open Top</option><option>Flat Rack</option></select>
+          <input type="text" placeholder="Откуда → Куда">
+          <textarea placeholder="Описание груза" rows="2"></textarea>
+          <button type="submit" class="btn-request" style="width:100%;height:50px;font-size:14px;">Рассчитать</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-section bg-black">
+    <div class="container">
+      <div class="section-label">Типы контейнеров</div>
+      <h2 class="section-title">С чем <em>работаем</em></h2>
+      <div>
+        <div class="cargo-row"><div class="cargo-num">20FT</div><div class="cargo-body"><h3>Стандартный 20-футовый</h3><p>Самый распространённый тип. Подходит для тяжёлых грузов небольшого объёма. Совместим со всей ж/д и портовой инфраструктурой.</p><dl class="cargo-meta"><div><dt>Размеры внутри</dt><dd>5.87 × 2.35 × 2.39 м</dd></div><div><dt>Объём</dt><dd>33 м³</dd></div><div><dt>Грузоподъёмность</dt><dd>28 т</dd></div></dl></div></div>
+        <div class="cargo-row"><div class="cargo-num">40FT</div><div class="cargo-body"><h3>Стандартный 40-футовый</h3><p>Удвоенный объём для крупных партий. Оптимален для объёмных и лёгких грузов. Экономически выгоднее при больших загрузках.</p><dl class="cargo-meta"><div><dt>Размеры внутри</dt><dd>12.03 × 2.35 × 2.39 м</dd></div><div><dt>Объём</dt><dd>67 м³</dd></div><div><dt>Грузоподъёмность</dt><dd>26 т</dd></div></dl></div></div>
+        <div class="cargo-row"><div class="cargo-num">40HC</div><div class="cargo-body"><h3>High Cube — увеличенная высота</h3><p>На 30 см выше стандартного 40ft. Идеален для объёмных лёгких грузов: мебель, текстиль, бытовая техника.</p><dl class="cargo-meta"><div><dt>Высота внутри</dt><dd>2.69 м (+30 см)</dd></div><div><dt>Объём</dt><dd>76 м³</dd></div><div><dt>Грузоподъёмность</dt><dd>26 т</dd></div></dl></div></div>
+        <div class="cargo-row"><div class="cargo-num">OT</div><div class="cargo-body"><h3>Open Top — открытый верх</h3><p>Без жёсткой крыши. Загрузка краном сверху. Для оборудования, превышающего стандартную высоту контейнера.</p><dl class="cargo-meta"><div><dt>Загрузка</dt><dd>Сверху краном</dd></div><div><dt>Форматы</dt><dd>20ft и 40ft</dd></div><div><dt>Тип грузов</dt><dd>Крупногабаритное оборудование</dd></div></dl></div></div>
+        <div class="cargo-row"><div class="cargo-num">FR</div><div class="cargo-body"><h3>Flat Rack — платформа</h3><p>Без боковых стен. Загрузка сбоку, сверху и торцом. Нестандартные грузы, спецтехника, длинномеры.</p><dl class="cargo-meta"><div><dt>Загрузка</dt><dd>Боковая, верхняя, торцевая</dd></div><div><dt>Грузоподъёмность</dt><dd>до 45 т</dd></div><div><dt>Тип грузов</dt><dd>Спецтехника, нестандарт</dd></div></dl></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-section bg-dark">
+    <div class="container">
+      <div class="section-label">Как работаем</div>
+      <h2 class="section-title">Этапы <em>отправки</em></h2>
+      <div class="process-steps">
+        <div class="step"><div class="step-num">01</div><h4>Заявка</h4><p>Описание груза и маршрута</p></div>
+        <div class="step"><div class="step-num">02</div><h4>Подбор</h4><p>Выбор контейнера и расчёт</p></div>
+        <div class="step"><div class="step-num">03</div><h4>Погрузка</h4><p>Укладка груза, крепление</p></div>
+        <div class="step"><div class="step-num">04</div><h4>Отправка</h4><p>Пломба, документы, отправка</p></div>
+        <div class="step"><div class="step-num">05</div><h4>Доставка</h4><p>Мониторинг и передача</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section"><div class="container cta-inner"><div class="cta-text"><h2>Нужна перевозка контейнера?</h2><p>Рассчитаем стоимость в течение часа</p></div><button class="btn-white" onclick="openModal()">Получить расчёт</button></div></section>
+
+  <div class="modal-overlay" id="requestModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <h3>Оставить заявку</h3>
+      <p class="sub">Специалист свяжется с вами в течение часа</p>
+      <form id="requestForm" onsubmit="submitForm(event)">
+        <input type="text" placeholder="Ваше имя или компания" required>
+        <input type="tel" placeholder="+7 (___) ___-__-__" required>
+        <select>
+          <option value="" disabled selected>Выберите услугу...</option>
+          <option>Ж/Д крепление и увязка</option>
+          <option>Подвижной состав (аренда)</option>
+          <option>Контейнерные перевозки</option>
+          <option>Морские перевозки</option>
+          <option>Аренда спецтехники</option>
+          <option>Другое</option>
+        </select>
+        <input type="text" placeholder="Откуда → Куда">
+        <textarea placeholder="Описание груза (тип, вес, объём)" rows="3"></textarea>
+        <button type="submit" class="btn-request" style="width:100%;height:50px;font-size:14px;">Отправить заявку</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="images/logo.svg" alt="World Delivery">
+          <p>Транспортно-экспедиционная компания. Ж/Д перевозки по всей России с 2016 года.</p>
+        </div>
+        <div class="footer-col">
+          <h6>Услуги</h6>
+          <a href="lashing.html">Ж/Д Крепление и Увязка</a>
+          <a href="rolling-stock.html">Подвижной состав</a>
+          <a href="containers.html">Контейнерные перевозки</a>
+          <a href="sea-services.html">Морские перевозки</a>
+          <a href="rental-services.html">Аренда спецтехники</a>
+          <a href="oilfields.html">Доставка на месторождения</a>
+        </div>
+        <div class="footer-col">
+          <h6>Компания</h6>
+          <a href="about.html">О компании</a>
+          <a href="services.html">Все услуги</a>
+          <a href="documents.html">Документы</a>
+          <a href="partnership.html">Сотрудничество</a>
+          <a href="contacts.html">Контакты</a>
+        </div>
+        <div class="footer-col">
+          <h6>Контакты</h6>
+          <div class="footer-contact">
+            <a href="tel:+79219826098" class="ph">+7 (921) 982-60-98</a>
+            <p>Специалист по логистике</p>
+          </div>
+          <div class="footer-contact">
+            <a href="tel:+79129477429" class="ph">+7 (912) 947-74-29</a>
+            <p>Руководитель отдела</p>
+          </div>
+          <div class="footer-contact">
+            <a href="mailto:manager@world-d.ru" class="em">manager@world-d.ru</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 ООО «ВОЛД ДЕЛИВ». Все права защищены.</p>
+        <p>ИНН: ? — ОГРН: ?</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

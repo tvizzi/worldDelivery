@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты | World Delivery</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <script src="header.js"></script>
+  <script>loadHeader('contacts');</script>
+
+  <section class="page-hero bg-black">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="index.html">Главная</a><span>/</span>Контакты</nav>
+      <h1>Свяжитесь с <em>нами</em></h1>
+      <p class="lead">Специалисты World Delivery на связи в рабочее время. Горячая линия работает круглосуточно.</p>
+    </div>
+  </section>
+
+  <section class="page-section bg-dark">
+    <div class="container contacts-grid">
+      <div>
+        <div class="contact-card">
+          <h4>Специалист по логистике</h4>
+          <a href="tel:+79219826098" class="phone">+7 (921) 982-60-98</a>
+          <a href="mailto:manager@world-d.ru" class="email">manager@world-d.ru</a>
+        </div>
+        <div class="contact-card">
+          <h4>Руководитель отдела логистики</h4>
+          <a href="tel:+79129477429" class="phone">+7 (912) 947-74-29</a>
+          <p>По вопросам партнёрства и крупных маршрутов</p>
+        </div>
+        <div class="contact-card">
+          <h4>Центральный офис</h4>
+          <p>Адрес: ?<br>Пн–Пт: 9:00 – 18:00<br>Горячая линия: 24/7</p>
+        </div>
+      </div>
+      <div>
+        <div class="form-card">
+          <h3>Написать нам</h3>
+          <p>Заполните форму — ответим в течение часа</p>
+          <form onsubmit="submitForm(event)">
+            <input type="text" placeholder="Ваше имя" required>
+            <input type="tel" placeholder="+7 (___) ___-__-__" required>
+            <input type="email" placeholder="Email">
+            <textarea placeholder="Сообщение" rows="4"></textarea>
+            <button type="submit" class="btn-request" style="width:100%;height:50px;font-size:14px;">Отправить</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="modal-overlay" id="requestModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <h3>Оставить заявку</h3>
+      <p class="sub">Специалист свяжется с вами в течение часа</p>
+      <form id="requestForm" onsubmit="submitForm(event)">
+        <input type="text" placeholder="Ваше имя или компания" required>
+        <input type="tel" placeholder="+7 (___) ___-__-__" required>
+        <select>
+          <option value="" disabled selected>Выберите услугу...</option>
+          <option>Ж/Д крепление и увязка</option>
+          <option>Подвижной состав (аренда)</option>
+          <option>Контейнерные перевозки</option>
+          <option>Морские перевозки</option>
+          <option>Аренда спецтехники</option>
+          <option>Другое</option>
+        </select>
+        <input type="text" placeholder="Откуда → Куда">
+        <textarea placeholder="Описание груза (тип, вес, объём)" rows="3"></textarea>
+        <button type="submit" class="btn-request" style="width:100%;height:50px;font-size:14px;">Отправить заявку</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="images/logo.svg" alt="World Delivery">
+          <p>Транспортно-экспедиционная компания. Ж/Д перевозки по всей России с 2016 года.</p>
+        </div>
+        <div class="footer-col">
+          <h6>Услуги</h6>
+          <a href="lashing.html">Ж/Д Крепление и Увязка</a>
+          <a href="rolling-stock.html">Подвижной состав</a>
+          <a href="containers.html">Контейнерные перевозки</a>
+          <a href="sea-services.html">Морские перевозки</a>
+          <a href="rental-services.html">Аренда спецтехники</a>
+          <a href="oilfields.html">Доставка на месторождения</a>
+        </div>
+        <div class="footer-col">
+          <h6>Компания</h6>
+          <a href="about.html">О компании</a>
+          <a href="services.html">Все услуги</a>
+          <a href="documents.html">Документы</a>
+          <a href="partnership.html">Сотрудничество</a>
+          <a href="contacts.html">Контакты</a>
+        </div>
+        <div class="footer-col">
+          <h6>Контакты</h6>
+          <div class="footer-contact">
+            <a href="tel:+79219826098" class="ph">+7 (921) 982-60-98</a>
+            <p>Специалист по логистике</p>
+          </div>
+          <div class="footer-contact">
+            <a href="tel:+79129477429" class="ph">+7 (912) 947-74-29</a>
+            <p>Руководитель отдела</p>
+          </div>
+          <div class="footer-contact">
+            <a href="mailto:manager@world-d.ru" class="em">manager@world-d.ru</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 ООО «ВОЛД ДЕЛИВ». Все права защищены.</p>
+        <p>ИНН: ? — ОГРН: ?</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

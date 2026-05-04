@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О компании | World Delivery</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <script src="header.js"></script>
+  <script>loadHeader('about');</script>
+
+  <section class="page-hero bg-black">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="index.html">Главная</a><span>/</span>О компании</nav>
+      <h1>ООО «ВОЛД ДЕЛИВ» —<br><em>надёжный партнёр</em></h1>
+      <p class="lead">Транспортно-экспедиционная компания полного цикла. С 2016 года организуем ж/д перевозки грузов по всей России.</p>
+    </div>
+  </section>
+
+  <section class="page-section bg-dark">
+    <div class="container two-col">
+      <div>
+        <div class="section-label">О компании</div>
+        <p style="font-size:16px;color:#aaa;line-height:1.9;margin-bottom:22px;">Компания ООО «ВОЛД ДЕЛИВ» основана в 2016 году. Специализируемся на организации перевозок грузов железнодорожным транспортом. За 8 лет работы стали надёжным партнёром для предприятий нефтегазовой, строительной и промышленной отраслей.</p>
+        <p style="font-size:16px;color:#aaa;line-height:1.9;margin-bottom:36px;">Наши клиенты — компании, для которых важна надёжность, чёткое соблюдение сроков и опытная команда. Мы берём на себя полный цикл: от разработки схемы крепления до доставки груза в конечный пункт.</p>
+        <div class="feature-list">
+          <div class="feature-item"><span class="feature-num">01</span><div class="feature-body"><h4>Перевозка на открытом подвижном составе</h4><p>Полувагоны для сыпучих, строительных и промышленных грузов</p></div></div>
+          <div class="feature-item"><span class="feature-num">02</span><div class="feature-body"><h4>Контейнерные перевозки</h4><p>20ft и 40ft контейнеры по всей России</p></div></div>
+          <div class="feature-item"><span class="feature-num">03</span><div class="feature-body"><h4>Аренда подвижного состава</h4><p>Вагоны всех типов под любую задачу</p></div></div>
+          <div class="feature-item"><span class="feature-num">04</span><div class="feature-body"><h4>Разработка схем увязки</h4><p>НТУ, МТУ, чертежи, согласование с РЖД</p></div></div>
+          <div class="feature-item"><span class="feature-num">05</span><div class="feature-body"><h4>Доставка на месторождения Ямала</h4><p>Комплексная логистика: закупка МТР и доставка</p></div></div>
+        </div>
+      </div>
+      <div>
+        <div class="specs-grid" style="margin-bottom:28px;">
+          <div class="spec-item"><dt>Год основания</dt><dd>2016</dd></div>
+          <div class="spec-item"><dt>Опыт</dt><dd>8 лет</dd></div>
+          <div class="spec-item"><dt>Отправок/мес</dt><dd>100+</dd></div>
+          <div class="spec-item"><dt>Поддержка</dt><dd>24/7</dd></div>
+          <div class="spec-item"><dt>ИНН</dt><dd>?</dd></div>
+          <div class="spec-item"><dt>ОГРН</dt><dd>?</dd></div>
+        </div>
+        <div class="form-card">
+          <h3>Стать клиентом</h3>
+          <p>Оставьте контакты — расскажем об условиях работы</p>
+          <form onsubmit="submitForm(event)">
+            <input type="text" placeholder="Компания" required>
+            <input type="tel" placeholder="+7 (___) ___-__-__" required>
+            <textarea placeholder="Ваш запрос" rows="3"></textarea>
+            <button type="submit" class="btn-request" style="width:100%;height:50px;font-size:14px;">Отправить</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section"><div class="container cta-inner"><div class="cta-text"><h2>Нужна консультация?</h2><p>Специалист ответит на все вопросы в рабочее время</p></div><button class="btn-white" onclick="openModal()">Связаться с нами</button></div></section>
+
+  <div class="modal-overlay" id="requestModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <h3>Оставить заявку</h3>
+      <p class="sub">Специалист свяжется с вами в течение часа</p>
+      <form id="requestForm" onsubmit="submitForm(event)">
+        <input type="text" placeholder="Ваше имя или компания" required>
+        <input type="tel" placeholder="+7 (___) ___-__-__" required>
+        <select>
+          <option value="" disabled selected>Выберите услугу...</option>
+          <option>Ж/Д крепление и увязка</option>
+          <option>Подвижной состав (аренда)</option>
+          <option>Контейнерные перевозки</option>
+          <option>Морские перевозки</option>
+          <option>Аренда спецтехники</option>
+          <option>Другое</option>
+        </select>
+        <input type="text" placeholder="Откуда → Куда">
+        <textarea placeholder="Описание груза (тип, вес, объём)" rows="3"></textarea>
+        <button type="submit" class="btn-request" style="width:100%;height:50px;font-size:14px;">Отправить заявку</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="images/logo.svg" alt="World Delivery">
+          <p>Транспортно-экспедиционная компания. Ж/Д перевозки по всей России с 2016 года.</p>
+        </div>
+        <div class="footer-col">
+          <h6>Услуги</h6>
+          <a href="lashing.html">Ж/Д Крепление и Увязка</a>
+          <a href="rolling-stock.html">Подвижной состав</a>
+          <a href="containers.html">Контейнерные перевозки</a>
+          <a href="sea-services.html">Морские перевозки</a>
+          <a href="rental-services.html">Аренда спецтехники</a>
+          <a href="oilfields.html">Доставка на месторождения</a>
+        </div>
+        <div class="footer-col">
+          <h6>Компания</h6>
+          <a href="about.html">О компании</a>
+          <a href="services.html">Все услуги</a>
+          <a href="documents.html">Документы</a>
+          <a href="partnership.html">Сотрудничество</a>
+          <a href="contacts.html">Контакты</a>
+        </div>
+        <div class="footer-col">
+          <h6>Контакты</h6>
+          <div class="footer-contact">
+            <a href="tel:+79219826098" class="ph">+7 (921) 982-60-98</a>
+            <p>Специалист по логистике</p>
+          </div>
+          <div class="footer-contact">
+            <a href="tel:+79129477429" class="ph">+7 (912) 947-74-29</a>
+            <p>Руководитель отдела</p>
+          </div>
+          <div class="footer-contact">
+            <a href="mailto:manager@world-d.ru" class="em">manager@world-d.ru</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 ООО «ВОЛД ДЕЛИВ». Все права защищены.</p>
+        <p>ИНН: ? — ОГРН: ?</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
