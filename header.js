@@ -38,7 +38,6 @@ const WD_HEADER = [
 ' </div>',
 ' <div class="mega-col">',
 ' <h6>Дополнительно</h6>',
-' <a href="customs.html" class="mega-link"><strong>Таможенное оформление</strong><span>Международные перевозки</span></a>',
 ' <a href="storage.html" class="mega-link"><strong>Хранение грузов</strong><span>Открытые площадки и склады</span></a>',
 ' <a href="oilfields.html" class="mega-link"><strong>Доставка на месторождения</strong><span>Полуостров Ямал и Север</span></a>',
 ' </div>',
