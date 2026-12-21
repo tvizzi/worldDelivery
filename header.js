@@ -115,6 +115,13 @@ burger.addEventListener('click', function() {
 nav.classList.toggle('open');
 var spans = burger.querySelectorAll('span');
 var isOpen = nav.classList.contains('open');
+document.body.classList.toggle('menu-open', isOpen);
+document.querySelector('.site-header').classList.toggle('menu-open', isOpen);
+if (!isOpen && mega && toggle) {
+mega.classList.remove('open');
+toggle.classList.remove('open');
+toggle.setAttribute('aria-expanded', 'false');
+}
 if (isOpen) {
 spans[0].style.cssText = 'transform:rotate(45deg) translate(5px,5px)';
 spans[1].style.opacity = '0';
@@ -124,6 +131,16 @@ spans.forEach(function(s) { s.removeAttribute('style'); });
 }
 });
 }
+
+// Reset mobile menu when the window becomes wide
+window.addEventListener('resize', function() {
+if (window.innerWidth > 1000 && nav && nav.classList.contains('open')) {
+nav.classList.remove('open');
+document.body.classList.remove('menu-open');
+document.querySelector('.site-header').classList.remove('menu-open');
+if (burger) burger.querySelectorAll('span').forEach(function(s) { s.removeAttribute('style'); });
+}
+});
 
 // Modal close on backdrop
 document.addEventListener('click', function(e) {
