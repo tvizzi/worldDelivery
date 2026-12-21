@@ -191,6 +191,22 @@ img { display: block; max-width: 100%; }
 
 .mega-link span { font-size: 13px; color: var(--muted); }
 
+.mega-all {
+  display: block;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: .8px;
+  text-transform: uppercase;
+  color: var(--orange);
+  transition: color .2s;
+}
+
+.mega-all:hover {color: var(--orange2); }
+
+
 /* BURGER */
 .burger {
   display: none;
