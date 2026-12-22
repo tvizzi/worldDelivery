@@ -1,291 +1,497 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Глобал Солюшн НН — Ж/Д Логистика и Перевозки | Глобал Солюшн НН</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    .hero-content {
-      transform: translateY(-150px);
-    }
-  </style>
+<title>Глобал Солюшн НН — Ж/Д Логистика и Перевозки</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+<style>
+.hero-content {
+transform: translateY(-150px);
+}
+</style>
 </head>
-<body>
-  <script src="header.js"></script>
-  <script>loadHeader('home');</script>
 
-  <section class="hero">
-    <video autoplay loop muted playsinline class="hero-video">
-      <source src="images/truck.mp4" type="video/mp4">
-    </video>
-    <div class="hero-overlay"></div>
-    
-    <div class="container hero-content">
-      <div class="hero-label">Работаем с 2016 года</div>
-      <h1>Транспортно-экспедиционная<br>компания</h1>
-      <p class="hero-sub"><strong>Перевозки по всей России</strong>, включая Крайний Север, Сибирь.<br>Предоставляем <strong>спецтехнику, автотранспорт, подвижной состав</strong>.<br><strong>Контейнерные перевозки</strong>, ПРР любой сложности на вагонах и автотранспорте.</p>
-      <div class="hero-actions">
-        <a href="lashing.html" class="hero-btn primary">
-          <svg viewBox="0 0 16 16"><path d="M8 0L6.59 1.41 12.17 7H0v2h12.17l-5.58 5.59L8 16l8-8z"/></svg>
-          Ж/Д Крепление
-        </a>
-        <a href="rolling-stock.html" class="hero-btn">
-          <svg viewBox="0 0 16 16"><path d="M8 0L6.59 1.41 12.17 7H0v2h12.17l-5.58 5.59L8 16l8-8z"/></svg>
-          Подвижной состав
-        </a>
-        <a href="containers.html" class="hero-btn">
-          <svg viewBox="0 0 16 16"><path d="M8 0L6.59 1.41 12.17 7H0v2h12.17l-5.58 5.59L8 16l8-8z"/></svg>
-          Контейнеры
-        </a>
-        <a href="#" onclick="openModal(); return false;" class="hero-btn">Рассчитать фрахт</a>
-      </div>
-    </div>
-  </section>
+<body class="home-page">
 
-  <section class="services-section">
-    <div class="container">
-      <div class="services-inner">
-        <div class="services-col">
-          <div class="services-col-label">Основные услуги</div>
-          <a href="lashing.html" class="service-list-item"><div class="sli-body"><div class="sli-title">Ж/Д крепление и увязка</div><div class="sli-desc">Схемы крепления, НТУ и МТУ, погрузка</div></div></a>
-          <a href="rolling-stock.html" class="service-list-item"><div class="sli-body"><div class="sli-title">Подвижной состав</div><div class="sli-desc">Полувагоны, платформы, крытые вагоны в аренду</div></div></a>
-          <a href="containers.html" class="service-list-item"><div class="sli-body"><div class="sli-title">Контейнерные перевозки</div><div class="sli-desc">Отправка контейнеров 20 и 40 футов</div></div></a>
-          <a href="sea-services.html" class="service-list-item"><div class="sli-body"><div class="sli-title">Морские перевозки</div><div class="sli-desc">Северный морской путь</div></div></a>
-          <a href="rental-services.html" class="service-list-item"><div class="sli-body"><div class="sli-title">Аренда спецтехники</div><div class="sli-desc">Автокраны, полуприцепы и тралы на Ямале</div></div></a>
-        </div>
-        <div class="services-col">
-          <div class="services-col-label">Дополнительные услуги</div>
-          <a href="oilfields.html" class="service-list-item"><div class="sli-body"><div class="sli-title">Доставка на месторождения</div><div class="sli-desc">Логистика на полуострове Ямал</div></div></a>
-          <a href="storage.html" class="service-list-item"><div class="sli-body"><div class="sli-title">Хранение грузов</div><div class="sli-desc">Открытые площадки и холодные склады</div></div></a>
-          <a href="insurance.html" class="service-list-item"><div class="sli-body"><div class="sli-title">Страхование груза</div><div class="sli-desc">На время перевозки</div></div></a>
-          <a href="oilfields.html" class="service-list-item"><div class="sli-body"><div class="sli-title">Закупка МТР и доставка</div><div class="sli-desc">Купим, привезём, погрузим</div></div></a>
-        </div>
-      </div>
-    </div>
-  </section>
+<script src="header.js"></script>
+<script>loadHeader('home');</script>
 
-  <section class="advantages-section">
-    <div class="container">
-      <div class="adv-header">
-        <h2 class="adv-title">Грузы по железной дороге возим с <em>2016 года</em></h2>
-        <p class="adv-subtitle">Крепим негабарит и тяжеловесы, сдаём вагоны, отправляем контейнеры, возим на Ямал. Ниже коротко о том, чем мы отличаемся.</p>
-      </div>
-      <div class="accordion" id="accordion">
-        <div class="accordion-item">
-          <button class="accordion-btn" data-acc="0">
-            <span class="accordion-btn-title">Опыт работы с 2016 года</span>
-            <span class="icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M6 9l6 6 6-6"/>
-              </svg>
-            </span>
-          </button>
-          <div class="accordion-body" id="acc-0">
-            <div class="accordion-body-inner">
-              <p class="adv-body-text">Компания основана в 2016 году. За это время мы наладили работу с РЖД и транспортными узлами в ключевых регионах, в том числе на Ямале. В команде люди, которые занимаются ж/д логистикой каждый день.</p>
-              <ul class="adv-body-list"><li>10 лет на рынке</li><li>Сотни успешных отправок</li><li>Команда с допусками РЖД</li><li>Опыт работы в условиях Севера</li></ul>
-            </div>
-          </div>
-        </div>
-        <div class="accordion-item">
-          <button class="accordion-btn" data-acc="1">
-            <span class="accordion-btn-title">Собственный парк подвижного состава</span>
-            <span class="icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M6 9l6 6 6-6"/>
-              </svg>
-            </span>
-          </button>
-          <div class="accordion-body" id="acc-1">
-            <div class="accordion-body-inner">
-              <p class="adv-body-text">У нас свой парк: полувагоны, универсальные платформы и крытые вагоны. Поэтому погрузку планируем сами и не ждём чужие вагоны. Состав регулярно проходит ТО. Вагон приходит к месту погрузки быстро, и это экономит время и деньги клиента.</p>
-              <ul class="adv-body-list"><li>Полувагоны и платформы</li><li>Крытые вагоны в наличии</li><li>Регулярное ТО</li><li>GPS мониторинг в пути</li></ul>
-            </div>
-          </div>
-        </div>
-        <div class="accordion-item">
-          <button class="accordion-btn" data-acc="2">
-            <span class="accordion-btn-title">Разработка схем крепления под любой груз</span>
-            <span class="icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M6 9l6 6 6-6"/>
-              </svg>
-            </span>
-          </button>
-          <div class="accordion-body" id="acc-2">
-            <div class="accordion-body-inner">
-              <p class="adv-body-text">НТУ и МТУ — наша главная специализация. Инженеры работают с разными грузами: от контейнеров и металлоконструкций до нефтегазового оборудования и строительной техники. Документы согласуем с РЖД в установленные сроки.</p>
-              <ul class="adv-body-list"><li>Разработка НТУ и МТУ</li><li>Чертежи и эскизы погрузки</li><li>Согласование с РЖД</li><li>Срочная разработка за 24 ч</li></ul>
-            </div>
-          </div>
-        </div>
-        <div class="accordion-item">
-          <button class="accordion-btn" data-acc="3">
-            <span class="accordion-btn-title">Доставка на месторождения Полуострова Ямал</span>
-            <span class="icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M6 9l6 6 6-6"/>
-              </svg>
-            </span>
-          </button>
-          <div class="accordion-body" id="acc-3">
-            <div class="accordion-body-inner">
-              <p class="adv-body-text">Работаем с нефтегазовыми месторождениями Ямала: Бованенковское, Харасавэйское и другие. Мы не только возим груз: закупаем МТР, организуем доставку по железной дороге и грузим на месте. Всё делает один подрядчик.</p>
-              <ul class="adv-body-list"><li>Бованенковское месторождение</li><li>Закупка МТР под ключ</li><li>Перевалка груза на Север</li><li>Работа в условиях Крайнего Севера</li></ul>
-            </div>
-          </div>
-        </div>
-        <div class="accordion-item">
-          <button class="accordion-btn" data-acc="4">
-            <span class="accordion-btn-title">Отвечаем за груз</span>
-            <span class="icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M6 9l6 6 6-6"/>
-              </svg>
-            </span>
-          </button>
-          <div class="accordion-body" id="acc-4">
-            <div class="accordion-body-inner">
-              <p class="adv-body-text">Мы отвечаем материальной ответственностью за схемы крепления и за погрузку. Каждая отправка застрахована на весь путь. Вагоны видны в GPS-мониторинге в реальном времени, так что вы всегда знаете, где ваш груз.</p>
-              <ul class="adv-body-list"><li>Страхование груза</li><li>GPS мониторинг вагонов</li><li>Материальная ответственность</li><li>Полная отчётность по рейсу</li></ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<!-- ПЕРВЫЙ ЭКРАН -->
 
-  <section class="stats-section">
-    <div class="container">
-      <div class="stats-inner">
-        <div class="stat-item"><div class="stat-num">10<sup>лет</sup></div><div class="stat-label">Опыт работы</div><div class="stat-desc">Работаем с 2016 года</div></div>
-        <div class="stat-item"><div class="stat-num">100<sup>+</sup></div><div class="stat-label">Отправок в месяц</div><div class="stat-desc">Регулярные перевозки по России</div></div>
-        <div class="stat-item"><div class="stat-num">24/7</div><div class="stat-label">Горячая линия</div><div class="stat-desc">Работает круглосуточно</div></div>
-      </div>
-    </div>
-  </section>
+<section class="hero">
+<video autoplay loop muted playsinline class="hero-video">
+<source src="images/truck.mp4" type="video/mp4">
+</video>
 
-  <section class="about-section">
-    <div class="container">
-      <div class="about-inner">
-        <div>
-          <div class="about-label">О компании</div>
-          <h2 class="about-title">ООО «Глобал Солюшн НН» —<br>транспортно-экспедиционная<br>компания полного цикла</h2>
-          <p class="about-text">Работаем с 2016 года. Организуем перевозки грузов по железной дороге по всей России. Работаем с нефтегазовыми, строительными и промышленными предприятиями.</p>
-          <p class="about-text">Мы не просто перевозчик, а берём задачу целиком: разрабатываем схему крепления, подбираем вагоны, согласуем всё с РЖД и довозим груз до объекта.</p>
-          <div class="about-spec">
-            <div class="about-spec-item">Перевозка грузов на открытом подвижном составе</div>
-            <div class="about-spec-item">Контейнерные перевозки по всей России</div>
-            <div class="about-spec-item">Предоставление в аренду подвижного состава</div>
-            <div class="about-spec-item">Разработка схем увязки и крепления</div>
-            <div class="about-spec-item">Доставка на месторождения Полуострова Ямал</div>
-          </div>
-        </div>
-        <div>
-          <div class="form-card">
-            <h3>Получить расчёт</h3>
-            <p>Оставьте заявку, перезвоним в течение часа</p>
-            <form onsubmit="submitForm(event)">
-              <input type="text" placeholder="Ваше имя или компания" required>
-              <input type="tel" placeholder="+7 (___) ___-__-__" required>
-              <select><option value="" disabled selected>Выберите услугу...</option><option>Ж/Д крепление и увязка</option><option>Подвижной состав</option><option>Контейнерные перевозки</option><option>Морские перевозки</option><option>Аренда спецтехники</option></select>
-              <textarea placeholder="Маршрут и описание груза" rows="3"></textarea>
-              <button type="submit" class="btn-request" style="width:100%;height:50px;font-size:14px;">Отправить заявку</button>
-            </form>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<div class="hero-overlay"></div>
 
-  <script>
-    document.querySelectorAll('.accordion-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const idx = btn.dataset.acc;
-        const body = document.getElementById('acc-' + idx);
-        const open = btn.classList.contains('open');
-        document.querySelectorAll('.accordion-btn').forEach(b => b.classList.remove('open'));
-        document.querySelectorAll('.accordion-body').forEach(b => b.style.maxHeight = '0');
-        if (!open) {
-          btn.classList.add('open');
-          body.style.maxHeight = body.scrollHeight + 'px';
-        }
-      });
-    });
-  </script>
+<div class="container hero-content">
+<div class="hero-label">Работаем с 2016 года</div>
 
-  <div class="modal-overlay" id="requestModal">
-    <div class="modal-box">
-      <button class="modal-close" onclick="closeModal()">&times;</button>
-      <h3>Оставить заявку</h3>
-      <p class="sub">Перезвоним в течение часа</p>
-      <form id="requestForm" onsubmit="submitForm(event)">
-        <input type="text" placeholder="Ваше имя или компания" required>
-        <input type="tel" placeholder="+7 (___) ___-__-__" required>
-        <select>
-          <option value="" disabled selected>Выберите услугу...</option>
-          <option>Ж/Д крепление и увязка</option>
-          <option>Подвижной состав (аренда)</option>
-          <option>Контейнерные перевозки</option>
-          <option>Морские перевозки</option>
-          <option>Аренда спецтехники</option>
-          <option>Другое</option>
-        </select>
-        <input type="text" placeholder="Откуда → Куда">
-        <textarea placeholder="Описание груза (тип, вес, объём)" rows="3"></textarea>
-        <button type="submit" class="btn-request" style="width:100%;height:50px;font-size:14px;">Отправить заявку</button>
-      </form>
-    </div>
-  </div>
+<h1>Транспортно-экспедиционная<br>компания</h1>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-inner">
-        <div class="footer-brand">
-          <img src="images/logo.svg" alt="World Delivery">
-          <p>Транспортно-экспедиционная компания. Ж/Д перевозки по всей России с 2016 года.</p>
-        </div>
-        <div class="footer-col">
-          <h6>Услуги</h6>
-          <a href="lashing.html">Ж/Д крепление и увязка</a>
-          <a href="rolling-stock.html">Подвижной состав</a>
-          <a href="containers.html">Контейнерные перевозки</a>
-          <a href="sea-services.html">Морские перевозки</a>
-          <a href="rental-services.html">Аренда спецтехники</a>
-          <a href="oilfields.html">Доставка на месторождения</a>
-        </div>
-        <div class="footer-col">
-          <h6>Компания</h6>
-          <a href="about.html">О компании</a>
-          <a href="services.html">Все услуги</a>
-          <a href="documents.html">Документы</a>
-          <a href="partnership.html">Сотрудничество</a>
-          <a href="contacts.html">Контакты</a>
-        </div>
-        <div class="footer-col">
-          <h6>Контакты</h6>
-          <div class="footer-contact">
-            <a href="tel:+79219826098" class="ph">+7 (921) 982-60-98</a>
-            <p>Специалист по логистике</p>
-          </div>
-          <div class="footer-contact">
-            <a href="tel:+79129477429" class="ph">+7 (912) 947-74-29</a>
-            <p>Руководитель отдела</p>
-          </div>
-          <div class="footer-contact">
-            <a href="mailto:manager@world-d.ru" class="em">manager@world-d.ru</a>
-          </div>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>© 2026 ООО «Глобал Солюшн НН». Все права защищены.</p>
-        <p>ИНН: 7811816233 — ОГРН: 1267800039891</p>
-      </div>
-    </div>
-  </footer>
+<p class="hero-sub">
+<strong>Перевозки по всей России</strong>, включая Крайний Север, Сибирь.<br>
+Предоставляем <strong>спецтехнику, автотранспорт, подвижной состав</strong>.<br>
+<strong>Контейнерные перевозки</strong>, ПРР любой сложности на вагонах и автотранспорте.
+</p>
+
+<div class="hero-actions">
+<a href="lashing.html" class="hero-btn primary">
+<svg viewBox="0 0 16 16"><path d="M8 0L6.59 1.41 12.17 7H0v2h12.17l-5.58 5.59L8 16l8-8z"/></svg>
+Ж/Д Крепление
+</a>
+
+<a href="rolling-stock.html" class="hero-btn">
+<svg viewBox="0 0 16 16"><path d="M8 0L6.59 1.41 12.17 7H0v2h12.17l-5.58 5.59L8 16l8-8z"/></svg>
+Подвижной состав
+</a>
+
+<a href="containers.html" class="hero-btn">
+<svg viewBox="0 0 16 16"><path d="M8 0L6.59 1.41 12.17 7H0v2h12.17l-5.58 5.59L8 16l8-8z"/></svg>
+Контейнеры
+</a>
+
+<a href="#" onclick="openModal(); return false;" class="hero-btn">
+Рассчитать фрахт
+</a>
+</div>
+</div>
+</section>
+
+<!-- УСЛУГИ -->
+
+<section class="services-section">
+<div class="container">
+<div class="services-inner">
+
+<div class="services-col">
+<div class="services-col-label">Основные услуги</div>
+
+<a href="lashing.html" class="service-list-item">
+<div class="sli-body">
+<div class="sli-title">Ж/Д крепление и увязка</div>
+<div class="sli-desc">Схемы крепления, НТУ и МТУ, погрузка</div>
+</div>
+</a>
+
+<a href="rolling-stock.html" class="service-list-item">
+<div class="sli-body">
+<div class="sli-title">Подвижной состав</div>
+<div class="sli-desc">Полувагоны, платформы, крытые вагоны в аренду</div>
+</div>
+</a>
+
+<a href="containers.html" class="service-list-item">
+<div class="sli-body">
+<div class="sli-title">Контейнерные перевозки</div>
+<div class="sli-desc">Отправка контейнеров 20 и 40 футов</div>
+</div>
+</a>
+
+<a href="sea-services.html" class="service-list-item">
+<div class="sli-body">
+<div class="sli-title">Морские перевозки</div>
+<div class="sli-desc">Северный морской путь</div>
+</div>
+</a>
+
+<a href="rental-services.html" class="service-list-item">
+<div class="sli-body">
+<div class="sli-title">Аренда спецтехники</div>
+<div class="sli-desc">Автокраны, полуприцепы и тралы на Ямале</div>
+</div>
+</a>
+</div>
+
+<div class="services-col">
+<div class="services-col-label">Дополнительные услуги</div>
+
+<a href="oilfields.html" class="service-list-item">
+<div class="sli-body">
+<div class="sli-title">Доставка на месторождения</div>
+<div class="sli-desc">Логистика на полуострове Ямал</div>
+</div>
+</a>
+
+<a href="storage.html" class="service-list-item">
+<div class="sli-body">
+<div class="sli-title">Хранение грузов</div>
+<div class="sli-desc">Открытые площадки и холодные склады</div>
+</div>
+</a>
+
+<a href="insurance.html" class="service-list-item">
+<div class="sli-body">
+<div class="sli-title">Страхование груза</div>
+<div class="sli-desc">На время перевозки</div>
+</div>
+</a>
+
+<a href="oilfields.html" class="service-list-item">
+<div class="sli-body">
+<div class="sli-title">Закупка МТР и доставка</div>
+<div class="sli-desc">Купим, привезём, погрузим</div>
+</div>
+</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ПОЧЕМУ МЫ -->
+
+<section class="advantages-section" id="why-us">
+<div class="container">
+
+<div class="adv-header">
+<h2 class="adv-title">Почему <em>мы</em></h2>
+
+<p class="adv-subtitle">
+Грузы по железной дороге возим с 2016 года.
+Ниже коротко о том, чем мы отличаемся.
+</p>
+</div>
+
+<!-- СТАТИСТИКА -->
+
+<div class="stats-inner">
+
+<div class="stat-item">
+<div class="stat-num">10<sup>лет</sup></div>
+<div class="stat-label">Опыт работы</div>
+<div class="stat-desc">Работаем с 2016 года</div>
+</div>
+
+<div class="stat-item">
+<div class="stat-num">100<sup>+</sup></div>
+<div class="stat-label">Отправок в месяц</div>
+<div class="stat-desc">Регулярные перевозки по России</div>
+</div>
+
+<div class="stat-item">
+<div class="stat-num">24/7</div>
+<div class="stat-label">Горячая линия</div>
+<div class="stat-desc">Работает круглосуточно</div>
+</div>
+
+</div>
+
+<!-- ЗАГЛУШКИ ДЛЯ ФОТО -->
+
+<div class="why-photos">
+<div class="why-photo">Фото 1</div>
+<div class="why-photo">Фото 2</div>
+</div>
+
+<!-- ПРЕИМУЩЕСТВА -->
+
+<div class="accordion" id="accordion">
+
+<div class="accordion-item">
+<button class="accordion-btn" data-acc="0">
+<span class="accordion-btn-title">Опыт работы с 2016 года</span>
+<span class="icon">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 9l6 6 6-6"/>
+</svg>
+</span>
+</button>
+
+<div class="accordion-body" id="acc-0">
+<div class="accordion-body-inner">
+<p class="adv-body-text">
+Компания основана в 2016 году. За это время мы наладили работу
+с РЖД и транспортными узлами в ключевых регионах, в том числе
+на Ямале. В команде люди, которые занимаются ж/д логистикой каждый день.
+</p>
+
+<ul class="adv-body-list">
+<li>10 лет на рынке</li>
+<li>Сотни успешных отправок</li>
+<li>Команда с допусками РЖД</li>
+<li>Опыт работы в условиях Севера</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<button class="accordion-btn" data-acc="1">
+<span class="accordion-btn-title">Собственный парк подвижного состава</span>
+<span class="icon">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 9l6 6 6-6"/>
+</svg>
+</span>
+</button>
+
+<div class="accordion-body" id="acc-1">
+<div class="accordion-body-inner">
+<p class="adv-body-text">
+У нас свой парк: полувагоны, универсальные платформы и крытые
+вагоны. Поэтому погрузку планируем сами и не ждём чужие вагоны.
+Состав регулярно проходит ТО. Вагон приходит к месту погрузки быстро,
+и это экономит время и деньги клиента.
+</p>
+
+<ul class="adv-body-list">
+<li>Полувагоны и платформы</li>
+<li>Крытые вагоны в наличии</li>
+<li>Регулярное ТО</li>
+<li>GPS мониторинг в пути</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<button class="accordion-btn" data-acc="2">
+<span class="accordion-btn-title">Разработка схем крепления под любой груз</span>
+<span class="icon">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 9l6 6 6-6"/>
+</svg>
+</span>
+</button>
+
+<div class="accordion-body" id="acc-2">
+<div class="accordion-body-inner">
+<p class="adv-body-text">
+НТУ и МТУ — наша главная специализация. Инженеры работают
+с разными грузами: от контейнеров и металлоконструкций
+до нефтегазового оборудования и строительной техники.
+Документы согласуем с РЖД в установленные сроки.
+</p>
+
+<ul class="adv-body-list">
+<li>Разработка НТУ и МТУ</li>
+<li>Чертежи и эскизы погрузки</li>
+<li>Согласование с РЖД</li>
+<li>Срочная разработка за 24 ч</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<button class="accordion-btn" data-acc="3">
+<span class="accordion-btn-title">Доставка на месторождения Полуострова Ямал</span>
+<span class="icon">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 9l6 6 6-6"/>
+</svg>
+</span>
+</button>
+
+<div class="accordion-body" id="acc-3">
+<div class="accordion-body-inner">
+<p class="adv-body-text">
+Работаем с нефтегазовыми месторождениями Ямала:
+Бованенковское, Харасавэйское и другие. Мы не только возим груз:
+закупаем МТР, организуем доставку по железной дороге и грузим на месте.
+Всё делает один подрядчик.
+</p>
+
+<ul class="adv-body-list">
+<li>Бованенковское месторождение</li>
+<li>Закупка МТР под ключ</li>
+<li>Перевалка груза на Север</li>
+<li>Работа в условиях Крайнего Севера</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<button class="accordion-btn" data-acc="4">
+<span class="accordion-btn-title">Отвечаем за груз</span>
+<span class="icon">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 9l6 6 6-6"/>
+</svg>
+</span>
+</button>
+
+<div class="accordion-body" id="acc-4">
+<div class="accordion-body-inner">
+<p class="adv-body-text">
+Мы отвечаем материальной ответственностью за схемы крепления
+и за погрузку. Каждая отправка застрахована на весь путь.
+Вагоны видны в GPS-мониторинге в реальном времени,
+так что вы всегда знаете, где ваш груз.
+</p>
+
+<ul class="adv-body-list">
+<li>Страхование груза</li>
+<li>GPS мониторинг вагонов</li>
+<li>Материальная ответственность</li>
+<li>Полная отчётность по рейсу</li>
+</ul>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ФОРМА ЗАЯВКИ -->
+
+<section class="request-section" id="request">
+<div class="container">
+<div class="request-inner">
+
+<div class="form-card">
+<h3>Получить расчёт</h3>
+<p>Оставьте заявку, перезвоним в течение часа</p>
+
+<form onsubmit="submitForm(event)">
+<input type="text" placeholder="Ваше имя или компания" required>
+<input type="tel" placeholder="+7 (___) ___-__-__" required>
+
+<select>
+<option value="" disabled selected>Выберите услугу...</option>
+<option>Ж/Д крепление и увязка</option>
+<option>Подвижной состав</option>
+<option>Контейнерные перевозки</option>
+<option>Морские перевозки</option>
+<option>Аренда спецтехники</option>
+</select>
+
+<textarea placeholder="Маршрут и описание груза" rows="3"></textarea>
+
+<button type="submit" class="btn-request"
+style="width:100%;height:50px;font-size:14px;">
+Отправить заявку
+</button>
+</form>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- АККОРДЕОН -->
+
+<script>
+document.querySelectorAll('.accordion-btn').forEach(btn => {
+btn.addEventListener('click', () => {
+const idx = btn.dataset.acc;
+const body = document.getElementById('acc-' + idx);
+const open = btn.classList.contains('open');
+
+document.querySelectorAll('.accordion-btn')
+.forEach(b => b.classList.remove('open'));
+
+document.querySelectorAll('.accordion-body')
+.forEach(b => b.style.maxHeight = '0');
+
+if (!open) {
+btn.classList.add('open');
+body.style.maxHeight = body.scrollHeight + 'px';
+}
+});
+});
+</script>
+
+<!-- МОДАЛЬНАЯ ФОРМА -->
+
+<div class="modal-overlay" id="requestModal">
+<div class="modal-box">
+<button class="modal-close" onclick="closeModal()">&times;</button>
+
+<h3>Оставить заявку</h3>
+<p class="sub">Перезвоним в течение часа</p>
+
+<form id="requestForm" onsubmit="submitForm(event)">
+<input type="text" placeholder="Ваше имя или компания" required>
+<input type="tel" placeholder="+7 (___) ___-__-__" required>
+
+<select>
+<option value="" disabled selected>Выберите услугу...</option>
+<option>Ж/Д крепление и увязка</option>
+<option>Подвижной состав (аренда)</option>
+<option>Контейнерные перевозки</option>
+<option>Морские перевозки</option>
+<option>Аренда спецтехники</option>
+<option>Другое</option>
+</select>
+
+<input type="text" placeholder="Откуда → Куда">
+<textarea placeholder="Описание груза (тип, вес, объём)" rows="3"></textarea>
+
+<button type="submit" class="btn-request"
+style="width:100%;height:50px;font-size:14px;">
+Отправить заявку
+</button>
+</form>
+</div>
+</div>
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+<div class="container">
+<div class="footer-inner">
+
+<div class="footer-brand">
+<img src="images/logo.svg" alt="World Delivery">
+<p>Транспортно-экспедиционная компания. Ж/Д перевозки по всей России с 2016 года.</p>
+</div>
+
+<div class="footer-col">
+<h6>Услуги</h6>
+<a href="lashing.html">Ж/Д крепление и увязка</a>
+<a href="rolling-stock.html">Подвижной состав</a>
+<a href="containers.html">Контейнерные перевозки</a>
+<a href="sea-services.html">Морские перевозки</a>
+<a href="rental-services.html">Аренда спецтехники</a>
+<a href="oilfields.html">Доставка на месторождения</a>
+</div>
+
+<div class="footer-col">
+<h6>Компания</h6>
+<a href="about.html">О компании</a>
+<a href="services.html">Все услуги</a>
+<a href="documents.html">Документы</a>
+<a href="partnership.html">Сотрудничество</a>
+<a href="contacts.html">Контакты</a>
+</div>
+
+<div class="footer-col">
+<h6>Контакты</h6>
+
+<div class="footer-contact">
+<a href="tel:+79219826098" class="ph">+7 (921) 982-60-98</a>
+<p>Специалист по логистике</p>
+</div>
+
+<div class="footer-contact">
+<a href="tel:+79129477429" class="ph">+7 (912) 947-74-29</a>
+<p>Руководитель отдела</p>
+</div>
+
+<div class="footer-contact">
+<a href="mailto:manager@world-d.ru" class="em">manager@world-d.ru</a>
+</div>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+<p>© 2026 ООО «Глобал Солюшн НН». Все права защищены.</p>
+<p>ИНН: 7811816233 — ОГРН: 1267800039891</p>
+</div>
+</div>
+</footer>
+
 </body>
 </html>
