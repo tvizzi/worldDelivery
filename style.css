@@ -270,19 +270,22 @@ img { display: block; max-width: 100%; }
 }
 
 .hero h1 {
-  font-size: clamp(42px, 6vw, 80px);
-  font-weight: 900;
-  line-height: 1.05;
+  font-size: clamp(30px, 4.4vw, 58px);
+  font-weight: 800;
+  line-height: 1.12;
   letter-spacing: -.5px;
   color: #fff;
-  max-width: 900px;
+  max-width: 1040px;
   margin-bottom: 28px;
+  overflow-wrap: break-word;
 }
+
+.hero-sub strong { color: #fff; font-weight: 700; }
 
 .hero-sub {
   font-size: 18px;
   color: rgba(255,255,255,.72);
-  max-width: 620px;
+  max-width: 760px;
   line-height: 1.75;
   margin-bottom: 52px;
 }
