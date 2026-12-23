@@ -1011,7 +1011,7 @@ margin-bottom: 20px;
 }
 
 .home-page .hero h1 br {
-display: none;
+display: block;
 }
 
 .home-page .hero-label {
